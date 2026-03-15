@@ -3,11 +3,10 @@
 import json
 import functools
 from datetime import datetime, timezone, timedelta
-from typing import Any, Callable, Optional
+from typing import Any, Callable
 
 from kanoniv_agent_auth import (
     AgentKeyPair,
-    AgentIdentity,
     Delegation,
     Invocation,
     verify_invocation,
