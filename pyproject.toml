@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kanoniv-openai-agents"
+version = "0.1.0"
+description = "Cryptographic identity and delegation for OpenAI Agents SDK"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["agent", "identity", "openai", "delegation", "did", "ed25519"]
+dependencies = [
+    "kanoniv-agent-auth>=0.2.0",
+]
+
+[project.optional-dependencies]
+openai = ["openai-agents>=0.1.0"]
+
+[project.urls]
+Repository = "https://github.com/kanoniv/kanoniv-openai-agents"
+Homepage = "https://kanoniv.com"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kanoniv_openai_agents"]
